@@ -14,3 +14,7 @@ ALB
 Auto Scaling
 Route53
 CloudWatch
+
+
+# Lets start by running the Terraform Init cmd
+<img width="1503" height="370" alt="image" src="https://github.com/user-attachments/assets/0663f396-a46e-4284-8814-0cc01100ef0d" />
